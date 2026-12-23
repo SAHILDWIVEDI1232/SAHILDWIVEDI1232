@@ -74,6 +74,54 @@ Check out my repositories:
 
 ---
 
+## 📌 Featured Projects
+
+### 🍔 FlavorFeed – Food Discovery Platform
+
+A full-stack food discovery platform featuring short-form vertical video reels and an interactive, responsive content browsing experience.
+
+**Built with:** MongoDB, Express.js, React.js, Node.js, JavaScript, Mongoose, Cloudinary, Axios
+
+**Engineering Focus:**
+- Full-stack MERN application development
+- User and food partner registration and authentication
+- RESTful API development using Node.js and Express.js
+- MongoDB database management with Mongoose
+- Cloudinary integration for video storage and media delivery
+- Dynamic video rendering and responsive frontend design
+
+ [View Repository](https://github.com/SAHILDWIVEDI1232/Flavour-frontend)
+
+---
+
+### 👨‍💼 Employee Management System (EMS)
+
+An employee management application designed to streamline task assignment, task tracking, status updates, and employee work progress monitoring through dedicated Admin and Employee dashboards.
+
+**Built with:** React.js, JavaScript, Tailwind CSS, HTML5, CSS3, Local Storage, Cookies
+
+**Engineering Focus:**
+- Separate Admin and Employee dashboards
+- Task assignment and employee task management
+- Interactive task status updates and progress tracking
+- Reusable React components and dynamic UI
+- Authentication and session management using Local Storage and Cookies
+- Responsive UI development using Tailwind CSS
+
+ [View Repository](https://github.com/SAHILDWIVEDI1232/ems-vercel)
+
+---
+
+## 📊 Problem Solving
+
+I actively practice Data Structures & Algorithms and continuously improve my problem-solving skills.
+
+- 🟢 Solved **100+ coding problems on GeeksforGeeks**.
+- 🟡 Solved **100+ coding problems on LeetCode**.
+- 🧠 Regularly practicing DSA to strengthen logical thinking and coding skills.
+
+
+
 ## 🌐 Connect With Me
 
 - 💻 GitHub: [SAHILDWIVEDI1232](https://github.com/SAHILDWIVEDI1232)
